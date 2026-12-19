@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64">
+  <style>
+    @keyframes scan { from { transform: translateX(-220px) } to { transform: translateX(1000px) } }
+    @media (prefers-reduced-motion: no-preference) { .glint { animation: scan 6s ease-in-out infinite } }
+  </style>
+  <defs>
+    <linearGradient id="tape">
+      <stop offset="0" stop-color="#7091d3" stop-opacity=".6"/>
+      <stop offset=".18" stop-color="#7f9fdb"/>
+      <stop offset=".63" stop-color="#6781b4" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#5374b1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop offset="0" stop-color="#b6dafe" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e4edff" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#a7cdff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="wave"><path d="M5 30.5v3M10 30.5v3M15 30.5v3M20 29.5v5M25 28.5v7M30 26.5v11M35 25.5v13M40 26.5v11M45 26.5v11M50 24.5v15M55 24.5v15M60 27.5v9M65 29.5v5M70 26.5v11M75 24.5v15M80 24.5v15M85 24.5v15M90 22.5v19M95 17.5v29M100 14.5v35M105 16.5v31M110 17.5v29M115 13.5v37M120 13.5v37M125 19.5v25M130 20.5v23M135 14.5v35M140 10.5v43M145 14.5v35M150 20.5v23M155 22.5v19M160 22.5v19M165 24.5v15M170 26.5v11M175 27.5v9M180 26.5v11M185 24.5v15M190 24.5v15M195 24.5v15M200 21.5v21M205 18.5v27M210 19.5v25M215 22.5v19M220 22.5v19M225 20.5v23M230 19.5v25M235 23.5v17M240 27.5v9M245 22.5v19M250 15.5v33M255 15.5v33M260 16.5v31M265 12.5v39M270 7.5v49M275 9.5v45M280 15.5v33M285 18.5v27M290 17.5v29M295 19.5v25M300 26.5v11M305 26.5v11M310 23.5v17M315 22.5v19M320 23.5v17M325 26.5v11M330 26.5v11M335 25.5v13M340 26.5v11M345 27.5v9M350 28.5v7M355 27.5v9M360 28.5v7M365 28.5v7M370 28.5v7M375 27.5v9M380 26.5v11M385 26.5v11M390 27.5v9M395 27.5v9M400 25.5v13M405 25.5v13M410 27.5v9M415 28.5v7M420 26.5v11M425 23.5v17M430 23.5v17M435 23.5v17M440 20.5v23M445 17.5v29M450 18.5v27M455 22.5v19M460 23.5v17M465 23.5v17M470 25.5v13M475 28.5v7M480 29.5v5M485 28.5v7M490 27.5v9M495 27.5v9M500 28.5v7M505 27.5v9M510 25.5v13M515 26.5v11M520 27.5v9M525 27.5v9M530 26.5v11M535 27.5v9M540 28.5v7M545 28.5v7M550 26.5v11M555 25.5v13M560 26.5v11M565 27.5v9M570 26.5v11M575 26.5v11M580 27.5v9M585 28.5v7M590 29.5v5M595 28.5v7M600 28.5v7M605 28.5v7M610 28.5v7M615 26.5v11M620 25.5v13M625 26.5v11M630 27.5v9M635 27.5v9M640 27.5v9M645 28.5v7M650 30.5v3M655 30.5v3M660 30.5v3M665 29.5v5M670 30.5v3M675 30.5v3M680 30.5v3M685 30.5v3M690 30.5v3M695 30.5v3M700 30.5v3M705 30.5v3M710 30.5v3M715 31.5v1M720 31.5v1M725 30.5v3M730 30.5v3M735 30.5v3M740 30.5v3M745 30.5v3M750 30.5v3M755 30.5v3M760 30.5v3M765 30.5v3M770 30.5v3M775 30.5v3M780 30.5v3M785 30.5v3M790 30.5v3" stroke="white" stroke-width="3" stroke-linecap="round"/></mask>
+  </defs>
+  <g mask="url(#wave)">
+    <path d="M0 0H800V64H0Z" fill="url(#tape)"/>
+    <rect class="glint" x="-80" y="0" width="160" height="64" fill="url(#light)"/>
+  </g>
+</svg>

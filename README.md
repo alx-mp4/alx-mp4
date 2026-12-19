@@ -1,25 +1,21 @@
-<a href="#"><img align="left" width="125" height="125" src="assets/denji-circle.png" alt="Denji"></a>
+<p><picture><source
+    media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/sleeve-small.png"><source
+    media="(max-width: 680px)" srcset="assets/sleeve-small.gif"><source
+    media="(prefers-reduced-motion: reduce)" srcset="assets/sleeve.png"><img
+    src="assets/sleeve.gif" width="100%" alt="alx.mp4 — i write code sometimes. sometimes it works. music, energy drinks &amp; spicy food."></picture></p>
 
-👤 **`Name`** Aleksandar Haralanov
-<br/>
-<a href="#"><img align="right" src="https://skillicons.dev/icons?i=unity,java,cs,html,css&theme=dark" alt="Aleks' Skills"></a>
-💬 **`Lang`** Bulgarian, English
-<br/>
-💗 **`Like`** Music, Energy Drinks, Spicy Food
-<br/>
-💼 **`Does`** Computer Engineering Graduate
+<p><a href="https://github.com/alx-mp4/ChatGuard"><picture><source
+    media="(max-width: 680px)" srcset="assets/source-small.png"><img
+    src="assets/source.png" width="57%" alt="ChatGuard · Chat moderation for Minecraft Beta · View source"></picture></a><a href="https://alx-mp4.github.io/ChatGuard/"><picture><source
+    media="(max-width: 680px)" srcset="assets/guide-small.png"><img
+    src="assets/guide.png" width="43%" alt="Read the ChatGuard guide"></picture></a></p>
 
-<br/>
 <details>
-  <summary>⚡ <b><code>Stats</code></b></summary>
-  
+  <summary><b>GitHub stats</b> <img src="assets/signal.svg" width="46%" alt=""></summary>
+  <br>
   <p align="center">
-    <a href="#"><img src="https://github-readme-stats.vercel.app/api?username=alx-mp4&theme=github_dark&show_icons=true&hide_border=true&hide_title=true&line_height=32" alt="Aleks' GitHub Stats"></a>
-    <a href="#"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alx-mp4&layout=compact&theme=github_dark&hide_border=true&langs_count=18&hide_title=true" alt="Aleks' Top Langs"></a>
-    <br/>
-    <a href="#"><img src="https://github-profile-trophy.vercel.app/?username=alx-mp4&theme=darkhub&no-frame=true&no-bg=false&title=-Reviews" alt="Aleks' Trophies"></a>
-    <br/>
-    <br/>
-    <a href="#"><img src="https://komarev.com/ghpvc/?username=alx-mp4&style=for-the-badge"></a>
+    <img src="https://github-readme-stats.vercel.app/api?username=alx-mp4&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;disable_animations=true&amp;rank_icon=github&amp;line_height=32&amp;bg_color=25,030410,102040&amp;text_color=e7eaff&amp;icon_color=b6ccff&amp;ring_color=92afff&amp;border_radius=0" alt="GitHub activity">
+    <br><br>
+    <img src="https://komarev.com/ghpvc/?username=alx-mp4&amp;style=flat-square&amp;color=203466&amp;label=Profile+views" alt="Profile views">
   </p>
 </details>
